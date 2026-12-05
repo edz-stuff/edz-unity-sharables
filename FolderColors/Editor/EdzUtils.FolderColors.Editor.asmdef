@@ -1,5 +1,5 @@
 {
-    "name": "EdzUtils.EditorMods.Editor",
+    "name": "EdzUtils.FolderColors.Editor",
     "rootNamespace": "EdzUtils",
     "references": [],
     "includePlatforms": ["Editor"],

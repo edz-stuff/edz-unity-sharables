@@ -1,0 +1,8 @@
+{
+  "name": "com.edzutils.project-navigator",
+  "version": "1.0.0",
+  "displayName": "Project Navigator",
+  "description": "Folder bookmarks and back/forward selection history in the Project window toolbar.",
+  "unity": "6000.0",
+  "author": { "name": "Edward" }
+}
