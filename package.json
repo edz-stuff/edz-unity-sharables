@@ -1,0 +1,9 @@
+{
+  "name": "com.edzutils.editor-mods",
+  "version": "1.0.0",
+  "displayName": "Edz Editor Mods",
+  "description": "Two small Unity editor mods for the Project window. Folder Colors: right-click a folder to give it a colour. Project Navigator: folder bookmarks and back/forward selection history in the Project window toolbar.",
+  "unity": "6000.0",
+  "author": { "name": "Edward" },
+  "keywords": ["editor", "project window", "folders", "bookmarks", "navigation"]
+}
