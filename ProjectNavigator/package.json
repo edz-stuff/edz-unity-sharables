@@ -4,5 +4,5 @@
   "displayName": "Project Navigator",
   "description": "Folder bookmarks and back/forward selection history in the Project window toolbar.",
   "unity": "6000.0",
-  "author": { "name": "Edward" }
+  "author": { "name": "edz-stuff", "url": "https://github.com/edz-stuff" }
 }

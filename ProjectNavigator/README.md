@@ -9,7 +9,7 @@ Folder bookmarks plus browser-style back and forward through the assets you sele
 3. Paste this and click **Install**:
 
    ```
-   https://github.com/edwarddewolf/edz-unity-sharables.git?path=/ProjectNavigator
+   https://github.com/edz-stuff/edz-unity-sharables.git?path=/ProjectNavigator
    ```
 
 To install a fixed version, add its tag to the end, for example `...?path=/ProjectNavigator#project-navigator/v1.0.0` (once that release exists). To remove it, select it in Package Manager and click **Remove**.

@@ -9,7 +9,7 @@ Give any folder in Unity's Project window a colour so you can spot it at a glanc
 3. Paste this and click **Install**:
 
    ```
-   https://github.com/edwarddewolf/edz-unity-sharables.git?path=/FolderColors
+   https://github.com/edz-stuff/edz-unity-sharables.git?path=/FolderColors
    ```
 
 To install a fixed version, add its tag to the end, for example `...?path=/FolderColors#folder-colors/v1.0.0` (once that release exists). To remove it, select it in Package Manager and click **Remove**.

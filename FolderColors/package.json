@@ -4,5 +4,5 @@
   "displayName": "Folder Colors",
   "description": "Right-click a folder in the Project window to give its icon a colour.",
   "unity": "6000.0",
-  "author": { "name": "Edward" }
+  "author": { "name": "edz-stuff", "url": "https://github.com/edz-stuff" }
 }
